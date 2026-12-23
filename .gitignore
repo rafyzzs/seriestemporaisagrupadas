@@ -1,4 +1,11 @@
- 
-*.rds
- 
-*.rds
+# Arquivos de sessão do R / RStudio
+.Rhistory
+.RData
+.RDataTmp
+.Ruserdata
+.Rproj.user/
+*.Rproj
+
+# Quarto
+/.quarto/
+*_files/
