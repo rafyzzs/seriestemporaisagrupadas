@@ -29,4 +29,3 @@ Rodovias estudadas até o momento:
 ## Autor
 
 **Rafael Rodrigues da Costa Carvalho** — Ciência da Computação, UFSJ
-[LinkedIn](https://www.linkedin.com/in/rafael-rodrigues-03b951332)
